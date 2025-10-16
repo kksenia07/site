@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Студентка ВГУ</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: rgb(225, 217, 217);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .card {
+            background: rgb(255, 255, 255);
+            padding: 40px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+        }
+        
+        .photo {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border: 4px solid black;
+            margin-bottom: 20px;
+        }
+        
+        h1 {
+            color: black;
+            margin-bottom: 10px;
+        }
+        
+        .vsu-badge {
+            background: rgb(255, 255, 255);
+            color: rgb(0, 0, 0);
+            padding: 8px 15px;
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+        
+        .specialty {
+            color: black;
+            margin-bottom: 25px;
+            font-size: 16px;
+        }
+        
+        .contacts {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 25px;
+        }
+        
+        .contact {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 12px;
+            background: #f8f9fa;
+            text-decoration: none;
+            color: #030303;
+            transition: all 0.3s ease;
+        }
+        
+        .contact:hover {
+            background: #ffffff;
+            color: rgb(0, 0, 0);
+            transform: translateY(-2px);
+        }
+        
+        .vsu-link {
+            background:  rgb(255, 255, 255);
+            color: rgb(0, 0, 0);
+        }
+        
+        .vsu-link:hover {
+            background:  rgb(0, 0, 0);
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="vsu_gerb.jpg" alt="Фото" class="photo">
+        
+        <div class="vsu-badge">ВГУ</div>
+        
+        <h1>Скрыльникова ксения</h1>
+        
+        <div class="specialty">
+            Прикладная информатика в экономике<br>
+            1 курс
+        </div>
+        
+        <div class="contacts">
+            <a href="tel:+79050535795" class="contact">
+                📞 +7 (905) 053-57-95
+            </a>
+            
+            <a href="kseniaskrylnikova18@gmail.com" class="contact">
+                ✉️ kseniaskrylnikova18@gmail.com
+            </a>
+            
+            <a href="https://www.vsu.ru" target="_blank" class="contact vsu-link">
+                🎓 Сайт ВГУ
+            </a>
+             <a href="schedule.html">Расписание</a>
+</body>
+</html>
+        </div>
+    </div>
+</body>
+</html>

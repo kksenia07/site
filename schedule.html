@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мое расписание</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background:  rgb(225, 217, 217);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .back-link {
+            display: inline-block;
+            background: rgb(216, 196, 196);
+            color: rgb(0, 0, 0);
+            padding: 10px 20px;
+            text-decoration: none;
+            margin-bottom: 20px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .back-link:hover {
+            background:  rgb(167, 76, 76);
+            color: rgb(0, 0, 0);
+        }
+
+        h1 {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .week-nav {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .week-btn {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            padding: 8px 16px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .week-btn.active {
+            background: white;
+            color: rgb(0, 0, 0);
+        }
+
+        .schedule {
+            background: white;
+            padding: 30px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+
+        .day {
+            margin-bottom: 25px;
+            padding-bottom: 25px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .day:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+
+        .day-title {
+            color:rgb(0, 0, 0) ;
+            font-size: 20px;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid rgb(0, 0, 0);
+        }
+
+        .lesson {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 12px;
+            padding: 10px;
+            background: #f8f9fa;
+            transition: background 0.3s ease;
+        }
+
+        .lesson:hover {
+            background: #e9ecef;
+        }
+
+        .time {
+            font-weight: bold;
+            color: rgb(0, 0, 0);
+            min-width: 80px;
+        }
+
+        .subject {
+            flex: 1;
+            color: #000000;
+        }
+
+        .classroom {
+            color: #000000;
+            min-width: 60px;
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <a href="index.html" class="back-link">← Назад к визитке</a>
+            <h1>Мое расписание занятий</h1>
+        </div>
+
+        
+
+        <div class="schedule">
+            <!-- Понедельник -->
+            <div class="day">
+                <div class="day-title">Понедельник</div>
+                <div class="lesson">
+                    <span class="time">9:45-11:20</span>
+                    <span class="subject">История</span>
+                </div>
+                <div class="lesson">
+                    <span class="time">11:30-13:05</span>
+                    <span class="subject">русский язык (лекция)</span>
+                </div>
+                <div class="lesson">
+                    <span class="time">13:25-15:00</span>
+                    <span class="subject">русский язык (семинар)</span>
+                </div>
+            </div>
+
+            <!-- Вторник -->
+            <div class="day">
+                <div class="day-title">Вторник</div>
+                <div class="lesson">
+                    <span class="time">9:45-11:20</span>
+                    <span class="subject">Программирование</span>
+                    <span class="classroom">ауд. 292</span>
+                </div>
+                <div class="lesson">
+                    <span class="time">11:30-13:05</span>
+                    <span class="subject">Веб-программирование</span>
+                    <span class="classroom">ауд. 297</span>
+                </div>
+                <div class="lesson">
+                    <span class="time">13:25-15:00</span>
+                    <span class="subject">Фк</span>
+                </div>
+                <div class="lesson">
+                    <span class="time">15:10-16:50</span>
+                    <span class="subject">Мат-анализ</span>
+                    <span class="classroom">ауд. 305п</span>
+                </div>
+                <div class="lesson">
+                    <span class="time">16:55-18:30</span>
+                    <span class="subject">Мат-анализ</span>
+                    <span class="classroom">ауд. 292</span>
+                </div>
+            </div>
+
+            <!-- Среда -->
+            <div class="day">
+                <div class="day-title">Среда</div>
+                <div class="lesson">
+                    <span class="time">09:45-11:20</span>
+                    <span class="subject">Английский</span>
+                    <span class="classroom">ауд. 320</span>
+                </div>
+                <div class="lesson">
+                    <span class="time">11:30-13:05</span>
+                    <span class="subject">Прикладная информатика</span>
+                    <span class="classroom">ауд. 320</span>
+                </div>
+            </div>
+
+            <!-- Четверг -->
+            <div class="day">
+                <div class="day-title">Четверг</div>
+                <div class="lesson">
+                    <span class="time">8:00-9:35</span>
+                    <span class="subject">Дискретная математика</span>
+                    <span class="classroom">ауд. 407</span>
+                </div>
+                <div class="lesson">
+                    <span class="time">9:45-11:20</span>
+                    <span class="subject">Дискретная математика</span>
+                    <span class="classroom">ауд. 320</span>
+                </div>
+            </div>
+
+            <!-- Пятница -->
+            <div class="day">
+                <div class="day-title">Пятница</div>
+                <div class="lesson">
+                    <span class="time">13:00-14:30</span>
+                    <span class="subject">ОРГ</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
